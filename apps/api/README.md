@@ -21,7 +21,7 @@ Plataforma de cursos online no estilo marketplace
 - [ ] Deve ser possível buscar e visualizar lista de cursos;
 - [ ] Deve ser possível atualizar curso;
 
-### Enrollements
+### Enrollments
 - [ ] Deve ser possível realizar matrícula em cursos pagos ou gratuitos;
 - [ ] Deve ser possível buscar e visualizar detalhes de matrícula;
 - [ ] Deve ser possível excluir matrícula;
